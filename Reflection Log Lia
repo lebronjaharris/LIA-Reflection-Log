@@ -1,0 +1,18 @@
+1) What was Done?
+We built a machine with seven cups, each containing an LDR. When an LDR is blocked, it is shown on the Arduino serial monitor. The Arduino then sends a signal to the ESP32, which resends a signal back to 
+the Arduino. The Arduino uses this signal to control a servo motor that drops a platform and releases the balls in the cups, resetting the machine so it can be played again. We coded both the Arduino and the ESP32.
+
+2) What i learned
+I learned a lot during this project, including how to program in Python and how to use a Raspberry Pi, 
+which I did not even know existed before. I also learned how to properly use the computerterminal and how to use and program an ESP32.
+
+3) The challenges we faced
+Building the machine was challenging. we knew how we wanted it to look, but it took a lot of brainstorming to figure out how to actually build it. Another challenge was that the small DC motor we used to raise and 
+lower the platform was too weak, so we switched to a servo motor. However, the servo motor only rotated 180 degrees, which was not enough for the platform movement. To solve this, I built a pulley system that
+allowed the platform to be successfully lowered and raised. Wiring was also difficult because of the tight space, which we had not planned for. Lastly, the website we wanted to create to display the winner did 
+not work despite many attempts, so we decided to remove it from the project.
+
+4) What would you improve or do diffrently
+I would spend more time brainstorming the materials and the construction process before finalizing and choosing the project. I would plan in detail how each part of the machine would be built and 
+how the components would fit together. I would also think more carefully about the wiring, including where the wires would run and how much space would be needed, to avoid issues caused by tight areas. 
+Better planning at the beginning would have made the building and troubleshooting process more efficient.
